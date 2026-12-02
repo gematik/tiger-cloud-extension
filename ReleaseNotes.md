@@ -1,5 +1,10 @@
 # Changelog tiger-cloud-extension
 
+# Release 5.0.0
+## Breaking Changes
+* TGR-2351: Migrate tiger to JDK 21
+* TCLE-46: update pom for Jandex
+
 # Release 4.4.4
 
 * TCLE-43: Fixed DockerManager initialization so Docker is only required when a docker or compose server is configured.
